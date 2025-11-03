@@ -1,0 +1,19 @@
+@use '@/styles/_variables.scss';
+
+.themeBtn {
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  border: none;
+  background-color: var(--color-background-soft);
+  color: var(--color-text);
+  transition: all linear 0.2s;
+  border-radius: 5px;
+
+  &:hover {
+    background-color: var(--color-background-mute);
+  }
+}

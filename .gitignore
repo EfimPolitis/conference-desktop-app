@@ -7,4 +7,3 @@ build
 .tanstack
 .vscode
 *.log*
-src/

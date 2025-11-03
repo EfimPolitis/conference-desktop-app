@@ -1,0 +1,43 @@
+.background {
+  position: absolute;
+
+  z-index: -1;
+  border-radius: 100%;
+  bottom: -800px;
+  right: -500px;
+  background-color: var(--ev-c-black);
+}
+
+.background_dark {
+  height: 3000px;
+  width: 3000px;
+  animation: growup 1s ease;
+}
+
+.background_light {
+  height: 0px;
+  width: 0px;
+  animation: growdown 1s ease;
+}
+
+@keyframes growup {
+  from {
+    width: 0;
+    height: 0;
+  }
+  to {
+    width: 3000px;
+    height: 3000px;
+  }
+}
+
+@keyframes growdown {
+  from {
+    width: 3000px;
+    height: 3000px;
+  }
+  to {
+    width: 0;
+    height: 0;
+  }
+}

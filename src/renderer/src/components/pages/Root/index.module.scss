@@ -1,0 +1,107 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  .theme_toggler {
+    position: absolute;
+    top: 30px;
+    right: 30px;
+  }
+
+  .logo {
+    margin-bottom: 20px;
+    -webkit-user-drag: none;
+    height: 128px;
+    width: 128px;
+    will-change: filter;
+    transition: filter 300ms;
+  }
+
+  .logo:hover {
+    filter: drop-shadow(0 0 1.2em var(--color-primary));
+  }
+
+  .text {
+    font-size: 28px;
+    color: var(--color-text);
+    font-weight: 700;
+    line-height: 32px;
+    text-align: center;
+    margin: 0 10px;
+    padding: 16px 0;
+    transition: color 1s ease;
+  }
+
+  .word_1 {
+    color: var(--color-primary);
+    font-weight: 700;
+  }
+
+  .word_2 {
+    color: var(--color-primary);
+    font-weight: 700;
+  }
+
+  .actions {
+    display: flex;
+    gap: 20px;
+    padding-top: 32px;
+    margin: -6px;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+
+    .action {
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+      border: 1px solid transparent;
+      text-align: center;
+      font-weight: 600;
+      font-size: 18px;
+      white-space: nowrap;
+      border-radius: 5px;
+      padding: 0 20px;
+      line-height: 38px;
+      color: var(--color-text);
+      background-color: var(--color-background-mute);
+      transition:
+        box-shadow 0.5s ease-in-out,
+        background-color 0.5s ease,
+        color 1s ease;
+    }
+
+    .action:hover {
+      box-shadow: inset 20em 0 0 0 var(--color-primary);
+      color: var(--ev-c-white);
+    }
+
+    .action:active {
+      transform: scale(0.98);
+    }
+  }
+
+  .version {
+    position: absolute;
+    bottom: 30px;
+    right: 30px;
+    margin: 0 auto;
+    padding: 8px 15px;
+    font-family: 'Menlo', 'Lucida Console', monospace;
+    display: inline-flex;
+    overflow: hidden;
+    align-items: center;
+    border-radius: 5px;
+    background-color: var(--color-background-mute);
+    backdrop-filter: blur(24px);
+    transition:
+      background-color 0.5s ease,
+      color 1s ease;
+
+    span {
+      display: block;
+      font-size: 14px;
+      line-height: 14px;
+    }
+  }
+}
